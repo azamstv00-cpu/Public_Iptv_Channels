@@ -1,7 +1,7 @@
 #EXTM3U
 # Merged by EftyNur
-# Generated: 2026-12-01 05:33:10 Bangladesh Standard Time
-# Sources: 8 | Channels: 39 | Groups: 6
+# Generated: 2026-12-01 20:45:45 Bangladesh Standard Time
+# Sources: 8 | Channels: 38 | Groups: 5
 
 
 #SOURCE-TITLE:HimelOp
@@ -73,31 +73,47 @@ https://qp-pldt-live-bpk-ucd-prod.akamaized.net/bpk-tv/fifa_ppv1/default/index.m
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tll6uwepxa/out/v1/a7f67cbb33df46539312956427343886/cenc.mpd?%7CdrmScheme=clearkey&drmLicense=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
 
 #SOURCE-TITLE:Prime Video
-#EXTINF:-1 tvg-id="B0HMC669H2" tvg-name="India tour of New Zealand 2026 - 2nd Test - New Zealand vs India" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.19313f89-c5fa-4a9c-9365-3678c06bba58/15/BOXART-16X9/en-US._UR1920 group-title="Prime Video",1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="Prime Video Sports",India tour of New Zealand 2026 - 2nd Test - New Zealand vs India
+#EXTINF:-1 tvg-id="B0HRNV9VKC" tvg-name="Bangladesh tour of South Africa 2026 - 1st ODI - South Africa vs Bangladesh" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.bcba7ca3-3e47-42d4-ba10-e0d619c2973b/5/BOXART-16X9/en-US._UR1920 group-title="Prime Video",1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="Prime Video Sports",Bangladesh tour of South Africa 2026 - 1st ODI - South Africa vs Bangladesh
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=43791556ff6b879056f156ce170c4597:940301c0276c3ff783397a48d3d2f43b
-https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/kucf2h1t9d/out/v1/6507895d82844936aa867ed310affcce/cenc.mpd
-
-#SOURCE-TITLE:Sony Liv
-#EXTINF:-1 tvg-id="1090557608_ENG" tvg-name="2nd Test - Day 5 - 1 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029915/1795588181010383_NZ_vs_IND_2nd_Test_Day5_landscape_thumb.jpg" group-title="Sony Liv",2nd Test - Day 5 - 1 Dec 2026 [ENG]
-https://sonyeventsglobal.akamaized.net/hls/live/2119931/cricodi_3011/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796122618~acl=/*~id=70015349298099011644132933336714~hmac=92417c32c46e5334ed9e470aad733ce719a6eca26dd9ecf51c189442a342fafb
-#EXTINF:-1 tvg-id="1090557608_HIN" tvg-name="2nd Test - Day 5 - 1 Dec 2026 [HIN]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029915/1795588181010383_NZ_vs_IND_2nd_Test_Day5_landscape_thumb.jpg" group-title="Sony Liv",2nd Test - Day 5 - 1 Dec 2026 [HIN]
-https://sonyeventsglobal.akamaized.net/hls/live/2119921/cricodi_3011/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796122618~acl=/*~id=70015349298099011644132933336714~hmac=92417c32c46e5334ed9e470aad733ce719a6eca26dd9ecf51c189442a342fafb
-#EXTINF:-1 tvg-id="1090557608_KAN" tvg-name="2nd Test - Day 5 - 1 Dec 2026 [KAN]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029915/1795588181010383_NZ_vs_IND_2nd_Test_Day5_landscape_thumb.jpg" group-title="Sony Liv",2nd Test - Day 5 - 1 Dec 2026 [KAN]
-https://sonyeventsglobal.akamaized.net/hls/live/2119782/cricodi_3011/KAN/std_lrh-800300010.m3u8?hdnea=exp=1796122618~acl=/*~id=70015349298099011644132933336714~hmac=92417c32c46e5334ed9e470aad733ce719a6eca26dd9ecf51c189442a342fafb
-#EXTINF:-1 tvg-id="1090557608_TAM" tvg-name="2nd Test - Day 5 - 1 Dec 2026 [TAM]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029915/1795588181010383_NZ_vs_IND_2nd_Test_Day5_landscape_thumb.jpg" group-title="Sony Liv",2nd Test - Day 5 - 1 Dec 2026 [TAM]
-https://sonyeventsglobal.akamaized.net/hls/live/2119951/cricodi_3011/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796122618~acl=/*~id=70015349298099011644132933336714~hmac=92417c32c46e5334ed9e470aad733ce719a6eca26dd9ecf51c189442a342fafb
-#EXTINF:-1 tvg-id="1090557608_TEL" tvg-name="2nd Test - Day 5 - 1 Dec 2026 [TEL]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029915/1795588181010383_NZ_vs_IND_2nd_Test_Day5_landscape_thumb.jpg" group-title="Sony Liv",2nd Test - Day 5 - 1 Dec 2026 [TEL]
-https://sonyeventsglobal.akamaized.net/hls/live/2119941/cricodi_3011/TEL/std_lrh-800300010.m3u8?hdnea=exp=1796122618~acl=/*~id=70015349298099011644132933336714~hmac=92417c32c46e5334ed9e470aad733ce719a6eca26dd9ecf51c189442a342fafb
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029915/1795588181010383_NZ_vs_IND_2nd_Test_Day5_landscape_thumb.jpg" group-title="Sony Liv",2nd Test - Day 5 - India Tour of New Zealand 2026
-https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-INDNZ/master.m3u8?hdnea=exp=1796130832~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=dea0e1e25e91b1ab38c52e88bd017e8eca7215d0b172e7578797ee1d068e978f
+#KODIPROP:inputstream.adaptive.license_key=925e517ea162815b40767cb4f5571db4:441da8442a6ed382e949b81921307658
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vupxnm4gjz/out/v1/2a29ee52e61a408f82e222266a638f95/cenc.mpd
+#EXTINF:-1 tvg-id="B0HS4T5G6J" tvg-name="International League T20 2026 - 14th Match - Sharjah Warriorz vs Gulf Giants" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.8e7f8a55-9bd6-4d0f-9af6-3282789dabb8/2/BOXART-16X9/en-US._UR1920 group-title="Prime Video",1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="Prime Video Sports",International League T20 2026 - 14th Match - Sharjah Warriorz vs Gulf Giants
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=9f58364bbb1f2c14db49f15e689f822e:f65989dac8cd65c4c125b777d7a46195
+https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/gigppvigot/out/v1/bdc8d7ddc1c44a379fa51313f99af0c2/cenc.mpd
+#EXTINF:-1 tvg-id="B0HSCC2BMP" tvg-name="MotoGP-Valencia Grand Prix" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.0c6d168f-fd12-4f64-8a0b-9497c1ed4d68/2/BOXART-16X9/en-US._UR1920 group-title="Prime Video",1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="Prime Video Sports",MotoGP-Valencia Grand Prix
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=e03f302ec4dabcccca82cc9f76731ec9:53ea1027d2bf2893a552cf15bc0366de
+https://ABKZUBBAAAAAAAAMOGDEPYWZHI54A.ta-enf.emt-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WIymAWpwcmltZXZpZGVvBBprIlOmBhprDo0mA2pjbG91ZGZyb250AngoZmlkOjAxYTIzMGQ3LTVkOGUtNzJkYy05Y2E0LTgxNmY5ODkyNDRlNRkBOKEFoQJ4My9rOG5yMzM3ZTFnL291dC92MS84MTk3YzhlMDU1Yzk0YTg2ODYyMzY1M2FjNTVjMTBiZlgg1FL6OLPGrRKLkQdJ_C9JYp3-HqAvEeUu78ER5gO5Izo/IAD/ecb5167adc48418f9e275a06ed14a1f9/v1/dash/590183725645/imdb_amagi_amzn1_dv_live_csid_5357cf2a-51c8-4fa5-b996-cd307e0b7edc_us-east-1_iad_dash_h264/startover/clients/dash/manipulated-manifest-iad-prod/enc/k8nr337e1g/out/v1/8197c8e055c94a868623653ac55c10bf/31aab03c-683d-484e-854b-a42f8d4a39d0-cenc.mpd?aws.sessionId=8c9fe745-2266-48ba-8475-6ac3a3e0a117
+#EXTINF:-1 tvg-id="B0HSMV611F" tvg-name="South Africa vs. Bangladesh" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.91194db1-9035-4357-9182-c51cdf62e01e/3/BOXART-16X9/en-US._UR1920 group-title="Prime Video",1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="Prime Video Sports",South Africa vs. Bangladesh
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd
+#EXTINF:-1 tvg-id="B0HR72NL7P" tvg-name="The Morning Drive" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.aba13221-980e-4b84-9392-119f06e404cd/2/BOXART-16X9/en-US._UR1920 group-title="Prime Video",1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="Prime Video Sports",The Morning Drive
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=e14535ab02e4065cc846047f1feee48d:a51c5c164f9a6b0ae751afeec7f85052
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vax19ewjes/out/v1/f077d112d47e4a899664fa27031ba9fa/cenc.mpd
 
 #SOURCE-TITLE:Willow Events
-#EXTINF:-1 tvg-id="B0HMC669H2" tvg-name="India tour of New Zealand 2026 - 2nd Test - New Zealand vs India" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.19313f89-c5fa-4a9c-9365-3678c06bba58/15/BOXART-16X9/en-US._UR1920 group-title="Willow Events",1080_.jpeg" group-title="Cricket",India tour of New Zealand 2026 - 2nd Test - New Zealand vs India
+#EXTINF:-1 tvg-id="B0HRNV9VKC" tvg-name="Bangladesh tour of South Africa 2026 - 1st ODI - South Africa vs Bangladesh" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.bcba7ca3-3e47-42d4-ba10-e0d619c2973b/5/BOXART-16X9/en-US._UR1920 group-title="Willow Events",1080_.jpeg" group-title="Cricket",Bangladesh tour of South Africa 2026 - 1st ODI - South Africa vs Bangladesh
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=43791556ff6b879056f156ce170c4597:940301c0276c3ff783397a48d3d2f43b
-https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/kucf2h1t9d/out/v1/6507895d82844936aa867ed310affcce/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=925e517ea162815b40767cb4f5571db4:441da8442a6ed382e949b81921307658
+https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/vupxnm4gjz/out/v1/2a29ee52e61a408f82e222266a638f95/cenc.mpd
+#EXTINF:-1 tvg-id="B0HS4T5G6J" tvg-name="International League T20 2026 - 14th Match - Sharjah Warriorz vs Gulf Giants" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.8e7f8a55-9bd6-4d0f-9af6-3282789dabb8/2/BOXART-16X9/en-US._UR1920 group-title="Willow Events",1080_.jpeg" group-title="Cricket",International League T20 2026 - 14th Match - Sharjah Warriorz vs Gulf Giants
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=9f58364bbb1f2c14db49f15e689f822e:f65989dac8cd65c4c125b777d7a46195
+https://ss-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/gigppvigot/out/v1/bdc8d7ddc1c44a379fa51313f99af0c2/cenc.mpd
