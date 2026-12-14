@@ -1,7 +1,7 @@
 #EXTM3U
 # Merged by EftyNur
-# Generated: 2026-12-14 07:15:01 Bangladesh Standard Time
-# Sources: 8 | Channels: 32 | Groups: 4
+# Generated: 2026-12-14 22:08:15 Bangladesh Standard Time
+# Sources: 8 | Channels: 38 | Groups: 6
 
 
 #SOURCE-TITLE:HimelOp
@@ -73,9 +73,33 @@ https://qp-pldt-live-bpk-ucd-prod.akamaized.net/bpk-tv/fifa_ppv1/default/index.m
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tll6uwepxa/out/v1/a7f67cbb33df46539312956427343886/cenc.mpd?%7CdrmScheme=clearkey&drmLicense=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
 
 #SOURCE-TITLE:Prime Video
-#EXTINF:-1 tvg-id="B0HTJQFFSQ" tvg-name="San Diego Sockers at Empire Strykers" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.e9f3c374-8d4c-4e2b-b301-08d736d549e2/3/BOXART-16X9/en-US._UR1920 group-title="Prime Video",1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="Prime Video Sports",San Diego Sockers at Empire Strykers
+#EXTINF:-1 tvg-id="B0HT8MH7T3" tvg-name="Abu Dhabi Knight Riders vs. Dubai Capitals" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.44b09ac3-9ee7-4a27-a7a8-ff5e800ef313/3/BOXART-16X9/en-US._UR1920 group-title="Prime Video",1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="Prime Video Sports",Abu Dhabi Knight Riders vs. Dubai Capitals
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
-https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd
+#EXTINF:-1 tvg-id="B0HQCN32F8" tvg-name="International League T20 2026 - 30th Match - Abu Dhabi Knight Riders vs Dubai Capitals" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.d95a6a47-c1b7-4134-bce0-eaa73f74824a/2/BOXART-16X9/en-US._UR1920 group-title="Prime Video",1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="Prime Video Sports",International League T20 2026 - 30th Match - Abu Dhabi Knight Riders vs Dubai Capitals
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=b2d98b78521fa2008e1eb0422a441346:6b216e3bf0481768548f07e2001597e4
+https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/5wwmuntwpm/out/v1/77786834afad483ba874096a25189d6c/cenc.mpd
+
+#SOURCE-TITLE:Sony Liv
+#EXTINF:-1 tvg-id="1090559309_ENG" tvg-name="Kerala Blasters FC vs Punjab FC - 14 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030524/1796238121975912_ISL26_KeralaBlastersFC_vs_PunjabFC_landscape_thumb.jpg" group-title="Sony Liv",Kerala Blasters FC vs Punjab FC - 14 Dec 2026 [ENG]
+https://sonyeventsglobal.akamaized.net/hls/live/2120300/footlive1412/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797306899~acl=/*~id=04605755762342271860830010248493~hmac=4caabc648203bc3af6916c52025595b397b489cf404f7126748b0ffc3a8a7907
+#EXTINF:-1 tvg-id="1090559309_HIN" tvg-name="Kerala Blasters FC vs Punjab FC - 14 Dec 2026 [HIN]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030524/1796238121975912_ISL26_KeralaBlastersFC_vs_PunjabFC_landscape_thumb.jpg" group-title="Sony Liv",Kerala Blasters FC vs Punjab FC - 14 Dec 2026 [HIN]
+https://sonyeventsglobal.akamaized.net/hls/live/2120299/footlive1412/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797306899~acl=/*~id=04605755762342271860830010248493~hmac=4caabc648203bc3af6916c52025595b397b489cf404f7126748b0ffc3a8a7907
+#EXTINF:-1 tvg-id="1090559309_MAL" tvg-name="Kerala Blasters FC vs Punjab FC - 14 Dec 2026 [MAL]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030524/1796238121975912_ISL26_KeralaBlastersFC_vs_PunjabFC_landscape_thumb.jpg" group-title="Sony Liv",Kerala Blasters FC vs Punjab FC - 14 Dec 2026 [MAL]
+https://sonyeventsglobal.akamaized.net/hls/live/2120307/footlive1412/MAL/std_lrh-800300010.m3u8?hdnea=exp=1797306899~acl=/*~id=04605755762342271860830010248493~hmac=4caabc648203bc3af6916c52025595b397b489cf404f7126748b0ffc3a8a7907
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030524/1796238121975912_ISL26_KeralaBlastersFC_vs_PunjabFC_landscape_thumb.jpg" group-title="Sony Liv",Kerala Blasters FC vs Punjab FC - MG Indian Super League 2026-27
+https://sonydaimenew.akamaized.net/hls/live/2120300/footlive1412/ENG/master.m3u8?hdnea=exp=1797313383~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=9f7ef7f1a0bc94857f4694a9f72c44e430818bb04acfbcd70f2b1101b42d460a
+
+#SOURCE-TITLE:Willow Events
+#EXTINF:-1 tvg-id="B0HQCN32F8" tvg-name="International League T20 2026 - 30th Match - Abu Dhabi Knight Riders vs Dubai Capitals" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.d95a6a47-c1b7-4134-bce0-eaa73f74824a/2/BOXART-16X9/en-US._UR1920 group-title="Willow Events",1080_.jpeg" group-title="Cricket",International League T20 2026 - 30th Match - Abu Dhabi Knight Riders vs Dubai Capitals
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=b2d98b78521fa2008e1eb0422a441346:6b216e3bf0481768548f07e2001597e4
+https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/5wwmuntwpm/out/v1/77786834afad483ba874096a25189d6c/cenc.mpd
