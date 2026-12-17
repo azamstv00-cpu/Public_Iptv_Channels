@@ -1,7 +1,7 @@
 #EXTM3U
 # Merged by EftyNur
-# Generated: 2026-12-17 10:55:44 Bangladesh Standard Time
-# Sources: 8 | Channels: 35 | Groups: 5
+# Generated: 2026-12-17 17:29:22 Bangladesh Standard Time
+# Sources: 8 | Channels: 39 | Groups: 6
 
 
 #SOURCE-TITLE:HimelOp
@@ -73,29 +73,39 @@ https://qp-pldt-live-bpk-ucd-prod.akamaized.net/bpk-tv/fifa_ppv1/default/index.m
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tll6uwepxa/out/v1/a7f67cbb33df46539312956427343886/cenc.mpd?%7CdrmScheme=clearkey&drmLicense=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
 
 #SOURCE-TITLE:Prime Video
-#EXTINF:-1 tvg-id="B0HSYSGWL7" tvg-name="Australia vs. New Zealand" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.8b815c8b-1ab1-45c9-ab32-de1e822bc550/3/BOXART-16X9/en-US._UR1920 group-title="Prime Video",1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="Prime Video Sports",Australia vs. New Zealand
+#EXTINF:-1 tvg-id="B0HRCB1WXZ" tvg-name="Big Bash League 2026-27 - 4th Match - Hobart Hurricanes vs Brisbane Heat" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.7c22b39d-6cf9-4b4f-bedb-d65b7a4f32a5/2/BOXART-16X9/en-US._UR1920 group-title="Prime Video",1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="Prime Video Sports",Big Bash League 2026-27 - 4th Match - Hobart Hurricanes vs Brisbane Heat
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd
-#EXTINF:-1 tvg-id="B0HFHYHNC6" tvg-name="Miami (FL) vs. USC" tvg-logo="https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.ab2111e1-79a6-480b-909f-aac6b6639f06/3/BOXART-16X9/en-US/1920x1080._UR1920 group-title="Prime Video",1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMpng_.png" group-title="Prime Video Sports",Miami (FL) vs. USC
+#KODIPROP:inputstream.adaptive.license_key=95f85943eea03f64b65d988d4f0e2db8:8937c65e0700dc0b69e9f10e066da092
+https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/sybvjr2bv3/out/v1/db4bbfb98e4345788cb4ec16e9a8f84a/cenc.mpd
+#EXTINF:-1 tvg-id="B0HS5K661R" tvg-name="England tour of South Africa 2026-27 - 1st Test - South Africa vs England" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.79f9aa04-14c6-4700-96e2-bd5383694f54/3/BOXART-16X9/en-US._UR1920 group-title="Prime Video",1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="Prime Video Sports",England tour of South Africa 2026-27 - 1st Test - South Africa vs England
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=ad6e7091d1d36a16d5475bdb2d900888:8c67e6b1e4bcf1ee1f12167526ef2503
-https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/lcjfpbsdxg/out/v1/0a93294385c14668baeba1b60de9f791/cenc.mpd
-#EXTINF:-1 tvg-id="B0HPMK3QCS" tvg-name="New Zealand tour of Australia 2026-27 - 2nd Test - Australia vs New Zealand" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.12b18962-e63d-462f-a25f-3a6e7a6c2c79/4/BOXART-16X9/en-US._UR1920 group-title="Prime Video",1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="Prime Video Sports",New Zealand tour of Australia 2026-27 - 2nd Test - Australia vs New Zealand
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=25b957428b76a2ad2bc5f9c88a41c4d0:96b58bd4cb84a6fa4b750a5837012c8e
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yasl4j3yza/out/v1/2a2206caab404447b545828f3c4169bd/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=3536c872ece65a3a436ad8e9abb25c88:758b23919cd1d9f80a04bad83eb11abb
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ektakvor9a/out/v1/8bb9c5fe2111459da5bf20fdd332eaf0/cenc.mpd
+
+#SOURCE-TITLE:Sony Liv
+#EXTINF:-1 tvg-id="1090559617_BEN" tvg-name="Mumbai City FC vs Mohun Bagan Super Giant - 17 Dec 2026 [BEN]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796298317148168_ISL26_MumbaiCityFCvs_MBSG_landscape_thumb.jpg" group-title="Sony Liv",Mumbai City FC vs Mohun Bagan Super Giant - 17 Dec 2026 [BEN]
+https://sonyeventsglobal.akamaized.net/hls/live/2120308/Footlive1712/BEN/std_lrh-800300010.m3u8?hdnea=exp=1797548075~acl=/*~id=72634393123732254680954814040620~hmac=79fbf1f723ab54cf96a8124c6093af2ac2b9ec1540cb04e1c9a1a626f00e14c0
+#EXTINF:-1 tvg-id="1090559617_ENG" tvg-name="Mumbai City FC vs Mohun Bagan Super Giant - 17 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796298317148168_ISL26_MumbaiCityFCvs_MBSG_landscape_thumb.jpg" group-title="Sony Liv",Mumbai City FC vs Mohun Bagan Super Giant - 17 Dec 2026 [ENG]
+https://sonyeventsglobal.akamaized.net/hls/live/2120307/Footlive1712/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797548075~acl=/*~id=72634393123732254680954814040620~hmac=79fbf1f723ab54cf96a8124c6093af2ac2b9ec1540cb04e1c9a1a626f00e14c0
+#EXTINF:-1 tvg-id="1090559617_HIN" tvg-name="Mumbai City FC vs Mohun Bagan Super Giant - 17 Dec 2026 [HIN]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796298317148168_ISL26_MumbaiCityFCvs_MBSG_landscape_thumb.jpg" group-title="Sony Liv",Mumbai City FC vs Mohun Bagan Super Giant - 17 Dec 2026 [HIN]
+https://sonyeventsglobal.akamaized.net/hls/live/2120306/Footlive1712/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797548075~acl=/*~id=72634393123732254680954814040620~hmac=79fbf1f723ab54cf96a8124c6093af2ac2b9ec1540cb04e1c9a1a626f00e14c0
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796298317148168_ISL26_MumbaiCityFCvs_MBSG_landscape_thumb.jpg" group-title="Sony Liv",Mumbai City FC vs Mohun Bagan Super Giant - MG Indian Super League 2026-27
+https://sonydaimenew.akamaized.net/hls/live/2120307/Footlive1712/ENG/master.m3u8?hdnea=exp=1797556382~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=1d37c50a7b9891fa5e49d12eb19a07df3afa007f20bc02a533bf3783bdbf751d
 
 #SOURCE-TITLE:Willow Events
-#EXTINF:-1 tvg-id="B0HPMK3QCS" tvg-name="New Zealand tour of Australia 2026-27 - 2nd Test - Australia vs New Zealand" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.12b18962-e63d-462f-a25f-3a6e7a6c2c79/4/BOXART-16X9/en-US._UR1920 group-title="Willow Events",1080_.jpeg" group-title="Cricket",New Zealand tour of Australia 2026-27 - 2nd Test - Australia vs New Zealand
+#EXTINF:-1 tvg-id="B0HRCB1WXZ" tvg-name="Big Bash League 2026-27 - 4th Match - Hobart Hurricanes vs Brisbane Heat" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.7c22b39d-6cf9-4b4f-bedb-d65b7a4f32a5/2/BOXART-16X9/en-US._UR1920 group-title="Willow Events",1080_.jpeg" group-title="Cricket",Big Bash League 2026-27 - 4th Match - Hobart Hurricanes vs Brisbane Heat
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=25b957428b76a2ad2bc5f9c88a41c4d0:96b58bd4cb84a6fa4b750a5837012c8e
-https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/yasl4j3yza/out/v1/2a2206caab404447b545828f3c4169bd/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=95f85943eea03f64b65d988d4f0e2db8:8937c65e0700dc0b69e9f10e066da092
+https://ss-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/otfoq5qi6h/out/v1/65aac5f64e3d47c88d36088655159dc6/cenc.mpd
+#EXTINF:-1 tvg-id="B0HS5K661R" tvg-name="England tour of South Africa 2026-27 - 1st Test - South Africa vs England" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.79f9aa04-14c6-4700-96e2-bd5383694f54/3/BOXART-16X9/en-US._UR1920 group-title="Willow Events",1080_.jpeg" group-title="Cricket",England tour of South Africa 2026-27 - 1st Test - South Africa vs England
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=3536c872ece65a3a436ad8e9abb25c88:758b23919cd1d9f80a04bad83eb11abb
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ektakvor9a/out/v1/8bb9c5fe2111459da5bf20fdd332eaf0/cenc.mpd
