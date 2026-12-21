@@ -1,7 +1,7 @@
 #EXTM3U
 # Merged by EftyNur
-# Generated: 2026-12-21 05:48:02 Bangladesh Standard Time
-# Sources: 8 | Channels: 36 | Groups: 5
+# Generated: 2026-12-21 10:24:05 Bangladesh Standard Time
+# Sources: 8 | Channels: 36 | Groups: 6
 
 
 #SOURCE-TITLE:HimelOp
@@ -73,18 +73,12 @@ https://qp-pldt-live-bpk-ucd-prod.akamaized.net/bpk-tv/fifa_ppv1/default/index.m
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tll6uwepxa/out/v1/a7f67cbb33df46539312956427343886/cenc.mpd?%7CdrmScheme=clearkey&drmLicense=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
 
 #SOURCE-TITLE:Prime Video
-#EXTINF:-1 tvg-id="B0HTYWTPWX" tvg-name="Monster Jam LIVE From Anaheim group-title="Prime Video", CA" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.b8eff510-b7fe-4261-912d-89a43a22ba14/5/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="Prime Video Sports",Monster Jam LIVE From Anaheim, CA
+#EXTINF:-1 tvg-id="B0HPMK3QCS" tvg-name="New Zealand tour of Australia 2026-27 - 2nd Test - Australia vs New Zealand" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.12b18962-e63d-462f-a25f-3a6e7a6c2c79/11/BOXART-16X9/en-US._UR1920 group-title="Prime Video",1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="Prime Video Sports",New Zealand tour of Australia 2026-27 - 2nd Test - Australia vs New Zealand
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=6335da4b1ce142c1c6c1156b713e9dd9:bd62fe6319a61a5a6f798213f1dda0b9
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hrgfarhfhm/out/v1/5bc621696020445591a65f408b0da0f9/cenc.mpd
-#EXTINF:-1 tvg-id="B0HSKXRGTX" tvg-name="Winter Showcase: Long Island Nets vs. Rio Grande Valley Vipers" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.d53b100d-0a68-4550-9d1c-3b6d51484ce5/3/BOXART-16X9/en-US._UR1920 group-title="Prime Video",1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="Prime Video Sports",Winter Showcase: Long Island Nets vs. Rio Grande Valley Vipers
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=4ee9b41e5053ef434c13dbb783df9e32:a275236600bfaedf230286f7b71b0a99
-https://a79live-emt-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WIimAWpwcmltZXZpZGVvBBprPBb3BhprKFB3A2Zha2FtYWkCeChmaWQ6MDFhMjk1N2EtNTQ1Mi03NDA4LWEwZjMtZWI3MWJlZWJhYTg4GQE4oQWhAngzL3BxZnBxZGVjdzAvb3V0L3YxLzlkYmQ3ZTUxOWNmMzRmZTJhNTNhODVlZTg1YmM0MDdmWCCxJTdzFU_k2RqH6hkkae3zl5rpAJo1KYtFDJ6hdGKCZQ/CMH/86211cccbd094a57806470786035627e/v1/dash/487368008139/imdbtv_amzn1_dv_live_csid_e651883d-0750-447f-a030-e1edfc2e264a_us-east-1_cmh_dash_h264_none_stereo/startover/clients/dash/manipulated-manifest-iad-prod/enc/pqfpqdecw0/out/v1/9dbd7e519cf34fe2a53a85ee85bc407f/14a4e135-e9f2-4a3f-a844-0c4c8067579f-cenc.mpd?aws.sessionId=e0ebc054-e85e-43f5-913e-39600253182b
+#KODIPROP:inputstream.adaptive.license_key=804d9f965f24d87f0e6d37312ef7a9dc:4985f8259eceda7a4fd9c29670990b71
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/aobrv1pefk/out/v1/cdd72704b2d24176a1a6067502444880/cenc.mpd
 #EXTINF:-1 tvg-id="B0HSY17QGS" tvg-name="WPT Prime Championship Final Table" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.5e04c92f-2438-448d-9efa-7feafd79b1f7/6/BOXART-16X9/en-US._UR1920 group-title="Prime Video",1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="Prime Video Sports",WPT Prime Championship Final Table
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -94,6 +88,14 @@ https://a39live-emt-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZj
 
 #SOURCE-TITLE:Sony Liv
 #EXTINF:-1 tvg-id="1090560170_ENG" tvg-name="2nd ODI - 21 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031218/1797495350815945_NZ-W_vs_BAN-W_2nd-ODI_live_landscape_thumb.jpg" group-title="Sony Liv",2nd ODI - 21 Dec 2026 [ENG]
-https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797850350~acl=/*~id=44166626499599262298213322863221~hmac=31944c7fe7d7494f1688ab1a4e40f3ba9770fcf3e56b825463374825809b94fc
+https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797868514~acl=/*~id=62768372085286968033434579972454~hmac=fc63f3e10cab3f8011b0ad41808114abd061a19de27f78f135ded2098acbaffd
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031218/1797495350815945_NZ-W_vs_BAN-W_2nd-ODI_live_landscape_thumb.jpg" group-title="Sony Liv",2nd ODI - Bangladesh Women's Tour of New Zealand 2026
-https://sonydaimenew.akamaized.net/hls/live/2120300/Criclive2012/ENG/master.m3u8?hdnea=exp=1797858837~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=cf93e649a92fefa4641ef92fb87c08bc94f4b0585cbf2c82d2afc303d05b4e72
+https://sonydaimenew.akamaized.net/hls/live/2120300/Criclive2012/ENG/master.m3u8?hdnea=exp=1797876835~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=fb5140552c78bc79b8f0deb5e1fe44d1b76c5c7ec8260cbf106a29d090bfe4c5
+
+#SOURCE-TITLE:Willow Events
+#EXTINF:-1 tvg-id="B0HPMK3QCS" tvg-name="New Zealand tour of Australia 2026-27 - 2nd Test - Australia vs New Zealand" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.12b18962-e63d-462f-a25f-3a6e7a6c2c79/11/BOXART-16X9/en-US._UR1920 group-title="Willow Events",1080_.jpeg" group-title="Cricket",New Zealand tour of Australia 2026-27 - 2nd Test - Australia vs New Zealand
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=804d9f965f24d87f0e6d37312ef7a9dc:4985f8259eceda7a4fd9c29670990b71
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/aobrv1pefk/out/v1/cdd72704b2d24176a1a6067502444880/cenc.mpd
