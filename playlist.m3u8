@@ -1,7 +1,7 @@
 #EXTM3U
 # Merged by EftyNur
-# Generated: 2026-12-23 08:44:36 Bangladesh Standard Time
-# Sources: 8 | Channels: 35 | Groups: 5
+# Generated: 2026-12-23 15:38:44 Bangladesh Standard Time
+# Sources: 8 | Channels: 33 | Groups: 5
 
 
 #SOURCE-TITLE:HimelOp
@@ -73,21 +73,17 @@ https://qp-pldt-live-bpk-ucd-prod.akamaized.net/bpk-tv/fifa_ppv1/default/index.m
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tll6uwepxa/out/v1/a7f67cbb33df46539312956427343886/cenc.mpd?%7CdrmScheme=clearkey&drmLicense=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
 
 #SOURCE-TITLE:Prime Video
-#EXTINF:-1 tvg-id="B0HCCSDLHM" tvg-name="Fleet vs. Goldeneyes" tvg-logo="https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.3f789843-dd4b-4ca4-a7f8-715c7da30e7f/2/BOXART-16X9/en-US/1920x1080._UR1920 group-title="Prime Video",1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMpng_.png" group-title="Prime Video Sports",Fleet vs. Goldeneyes
+#EXTINF:-1 tvg-id="B0HSWYYRVH" tvg-name="Big Bash League 2026-27 - 10th Match - Adelaide Strikers vs Sydney Thunder" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.a401dac8-dbda-4a14-a4bf-3326fc5d6b37/2/BOXART-16X9/en-US._UR1920 group-title="Prime Video",1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="Prime Video Sports",Big Bash League 2026-27 - 10th Match - Adelaide Strikers vs Sydney Thunder
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=ad6e7091d1d36a16d5475bdb2d900888:8c67e6b1e4bcf1ee1f12167526ef2503
-https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/qy6usrjqzw/out/v1/48d0ffdc0c354fc8bf9b565c245d0f07/cenc.mpd
-#EXTINF:-1 tvg-id="B0HW1T6BMV" tvg-name="LOVB Miami at LOVB Minnesota" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.49f7c7c6-bad4-40cf-901f-ac7f265f66b1/3/BOXART-16X9/en-US._UR1920 group-title="Prime Video",1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="Prime Video Sports",LOVB Miami at LOVB Minnesota
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d6b2a631aa11e559d6afff25aceb1a92:46850a955085e407041827e8fa127f20
-https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/jblnx1yys1/out/v1/bf6e46b82bb244049b044d9a9edc7110/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=97b3570819c0fd915d77c7cb556d7643:52e960bc4f4b4fcd441aee1d08b9d57e
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ymh6wh6kzn/out/v1/266382c28bdd467f9f7c03b2402c0ebc/cenc.mpd
 
-#SOURCE-TITLE:Sony Liv
-#EXTINF:-1 tvg-id="1090560452_ENG" tvg-name="3rd ODI - 23 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031218/1797495556818945_NZ-W_vs_BAN-W_3rd-ODI_live_landscape_thumb.jpg" group-title="Sony Liv",3rd ODI - 23 Dec 2026 [ENG]
-https://sonyeventsglobal.akamaized.net/hls/live/2120307/criclive2212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798033862~acl=/*~id=31499059603984742970193636718579~hmac=9f71f2c3f206e52413b3e38d01742f59907424c27c80def8f749756175c1f0aa
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031218/1797495556818945_NZ-W_vs_BAN-W_3rd-ODI_live_landscape_thumb.jpg" group-title="Sony Liv",3rd ODI - Bangladesh Women's Tour of New Zealand 2026
-https://sonydaimenew.akamaized.net/hls/live/2120307/criclive2212/ENG/master.m3u8?hdnea=exp=1798042436~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=3e38f0e01b1a2ba34d87bdeac7ede23f63a553f4d58fc33b44b34538ee1e6391
+#SOURCE-TITLE:Willow Events
+#EXTINF:-1 tvg-id="B0HSWYYRVH" tvg-name="Big Bash League 2026-27 - 10th Match - Adelaide Strikers vs Sydney Thunder" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.a401dac8-dbda-4a14-a4bf-3326fc5d6b37/2/BOXART-16X9/en-US._UR1920 group-title="Willow Events",1080_.jpeg" group-title="Cricket",Big Bash League 2026-27 - 10th Match - Adelaide Strikers vs Sydney Thunder
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=97b3570819c0fd915d77c7cb556d7643:52e960bc4f4b4fcd441aee1d08b9d57e
+https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ymh6wh6kzn/out/v1/266382c28bdd467f9f7c03b2402c0ebc/cenc.mpd
