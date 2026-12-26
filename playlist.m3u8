@@ -1,7 +1,7 @@
 #EXTM3U
 # Merged by EftyNur
-# Generated: 2026-12-27 01:57:11 Bangladesh Standard Time
-# Sources: 8 | Channels: 31 | Groups: 3
+# Generated: 2026-12-27 05:29:25 Bangladesh Standard Time
+# Sources: 8 | Channels: 32 | Groups: 4
 
 
 #SOURCE-TITLE:HimelOp
@@ -71,3 +71,7 @@ https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/c7di7zkdor/out/v1
 https://qp-pldt-live-bpk-ucd-prod.akamaized.net/bpk-tv/fifa_ppv1/default/index.mpd?%7CdrmScheme=clearkey&drmLicense=603e4118f91f453282dc44850376aabd:be92f663ca1a10134a5b371ade386ccc
 #EXTINF:-1 tvg-chno="28" tvg-name="Willow Sports" group-title="Personal-Collection",Willow Sports
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tll6uwepxa/out/v1/a7f67cbb33df46539312956427343886/cenc.mpd?%7CdrmScheme=clearkey&drmLicense=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
+
+#SOURCE-TITLE:Sony Liv
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031470/1798210004275336_super_smash_AucklandAces_v_NorthernBrave_womens_landscape_thumb.jpg" group-title="Sony Liv",Auckland Hearts vs Northern Brave - Women's Super Smash 2026/27
+https://sonydaimenew.akamaized.net/hls/live/2120299/Criclive2612/ENG/master.m3u8?hdnea=exp=1798377200~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=40ed36c54fab92e6e7f230e418173b19102f11ad982ba35df0ed6eeec68b3a13
