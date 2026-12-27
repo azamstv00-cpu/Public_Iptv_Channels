@@ -1,7 +1,7 @@
 #EXTM3U
 # Merged by EftyNur
-# Generated: 2026-12-27 08:46:39 Bangladesh Standard Time
-# Sources: 8 | Channels: 33 | Groups: 4
+# Generated: 2026-12-27 15:53:00 Bangladesh Standard Time
+# Sources: 8 | Channels: 31 | Groups: 3
 
 
 #SOURCE-TITLE:HimelOp
@@ -71,9 +71,3 @@ https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/c7di7zkdor/out/v1
 https://qp-pldt-live-bpk-ucd-prod.akamaized.net/bpk-tv/fifa_ppv1/default/index.mpd?%7CdrmScheme=clearkey&drmLicense=603e4118f91f453282dc44850376aabd:be92f663ca1a10134a5b371ade386ccc
 #EXTINF:-1 tvg-chno="28" tvg-name="Willow Sports" group-title="Personal-Collection",Willow Sports
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tll6uwepxa/out/v1/a7f67cbb33df46539312956427343886/cenc.mpd?%7CdrmScheme=clearkey&drmLicense=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
-
-#SOURCE-TITLE:Sony Liv
-#EXTINF:-1 tvg-id="1090560657_ENG" tvg-name="Auckland Hearts vs Northern Brave - 27 Dec 2026  [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031470/1798210004275336_super_smash_AucklandAces_v_NorthernBrave_womens_landscape_thumb.jpg" group-title="Sony Liv",Auckland Hearts vs Northern Brave - 27 Dec 2026  [ENG]
-https://sonyeventsglobal.akamaized.net/hls/live/2120299/Criclive2612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798379546~acl=/*~id=67530638615232297368490360633506~hmac=9ecec308ed73b579c3d2abfd6113164788b245dcc9e6e1a80ba4cb2bccbe04c1
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031470/1798210004275336_super_smash_AucklandAces_v_NorthernBrave_womens_landscape_thumb.jpg" group-title="Sony Liv",Auckland Hearts vs Northern Brave - Women's Super Smash 2026/27
-https://sonydaimenew.akamaized.net/hls/live/2120299/Criclive2612/ENG/master.m3u8?hdnea=exp=1798388039~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=b89e98fc98bc44518e90f78346e3db89753d36a9bd9270502432f2a9baabb6cd
