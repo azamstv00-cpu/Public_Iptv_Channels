@@ -1,7 +1,7 @@
 #EXTM3U
 # Merged by EftyNur
-# Generated: 2026-12-30 06:10:17 Bangladesh Standard Time
-# Sources: 8 | Channels: 31 | Groups: 3
+# Generated: 2026-12-30 12:59:30 Bangladesh Standard Time
+# Sources: 8 | Channels: 33 | Groups: 4
 
 
 #SOURCE-TITLE:HimelOp
@@ -71,3 +71,9 @@ https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/c7di7zkdor/out/v1
 https://qp-pldt-live-bpk-ucd-prod.akamaized.net/bpk-tv/fifa_ppv1/default/index.mpd?%7CdrmScheme=clearkey&drmLicense=603e4118f91f453282dc44850376aabd:be92f663ca1a10134a5b371ade386ccc
 #EXTINF:-1 tvg-chno="28" tvg-name="Willow Sports" group-title="Personal-Collection",Willow Sports
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tll6uwepxa/out/v1/a7f67cbb33df46539312956427343886/cenc.mpd?%7CdrmScheme=clearkey&drmLicense=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
+
+#SOURCE-TITLE:Sony Liv
+#EXTINF:-1 tvg-id="1090560781_ENG" tvg-name="Northern Brave vs Central Stags - 30 Dec 2026  [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031487/1798284854700155_SuperSmash_mens_Northern_Brave_vs_Central_Stags_landscape_thumb.jpg" group-title="Sony Liv",Northern Brave vs Central Stags - 30 Dec 2026  [ENG]
+https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive3012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798653371~acl=/*~id=95360551942566104129570605886659~hmac=08f558f28a26c3e80ae3dd4cc716bbcc53081fd49f9db265e920910512b83238
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031487/1798284854700155_SuperSmash_mens_Northern_Brave_vs_Central_Stags_landscape_thumb.jpg" group-title="Sony Liv",Northern Brave vs Central Stags - Men's Super Smash 2026/27
+https://sonydaimenew.akamaized.net/hls/live/2120300/Criclive3012/ENG/master.m3u8?hdnea=exp=1798663437~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=c0bba0a9253fe13ee78e4c4d412204e79d9f1396edd8c1f9b5cc4f65616dbfb0
